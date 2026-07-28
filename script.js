@@ -20,6 +20,7 @@ const winPatterns = [
 ];
 
 const resetGame = () => {
+    count = 0;
     turnO = true;
     enableBoxes();
     msgContainer.classList.add("hide"); 
